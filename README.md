@@ -2,9 +2,16 @@
 
 <a href="https://ethantang2005.github.io/#ligand"><img align="right" width="23%" src="assets/l21.png" alt="Compare ligand L21 with its mirror image on my website"></a>
 
-I’m a chemistry undergraduate in the **Cuiying Honors Program at Lanzhou University**. My thesis combines transition-state searches and machine learning to study enantioselectivity in nickel-catalyzed cross-coupling.
+I’m a chemistry undergraduate in the **Cuiying Honors Program at Lanzhou University**. I study selectivity in nickel-catalyzed reactions and build [AI agents](https://ethantang2005.github.io/#agents) for computational chemistry.
 
 [Research website](https://ethantang2005.github.io/) · [yctang2005@gmail.com](mailto:yctang2005@gmail.com)
+
+## AI agent development
+
+- **[AgentFlow](https://ethantang2005.github.io/#agentflow)** — I built a Python and SQLite tool to coordinate Codex agents on my thesis. It tracks task dependencies, saves context for handoffs and requires a separate reviewer to accept each result before dependent work starts.
+- **[Research supervisor](https://ethantang2005.github.io/#supervisor)** — My research agent monitors long-running ORCA calculations. It flags outdated job reports and checks that the output still matches the version reviewed for a scientific claim.
+
+[Try a simulated ORCA review](https://ethantang2005.github.io/#agent-example)
 
 ## Recent work · December 2026
 
