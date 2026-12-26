@@ -1,57 +1,29 @@
-<h1 align="center">Yichen Tang</h1>
+# Yichen Tang
 
-<p align="center">
-  <strong>Chemistry · Machine Learning · Research Automation</strong>
-</p>
+<a href="https://ethantang2005.github.io/#ligand"><img align="right" width="23%" src="assets/l21.png" alt="View a calculated conformer of ligand L21 on my website"></a>
 
-<p align="center">
-  Chemistry undergraduate at Lanzhou University · Cuiying Honors Program
-  <br>
-  <a href="https://ethantang2005.github.io/">Website</a> ·
-  <a href="mailto:yctang2005@gmail.com">Email</a> ·
-  <a href="https://github.com/EthanTang2005/NiAsymCoupling">NiAsymCoupling</a>
-</p>
+I’m a chemistry undergraduate in the **Cuiying Honors Program at Lanzhou University**. I study how ligand structure affects enantioselectivity in nickel-catalyzed reactions. I also build tools for the lab, including a planner for column chromatography.
 
----
+[Research website](https://ethantang2005.github.io/) · [yctang2005@gmail.com](mailto:yctang2005@gmail.com)
 
-I'm interested in how chemical understanding, reliable data, and machine learning can work together to guide experiments. My work connects organic synthesis with reaction-data curation, molecular representations, and computational workflows.
+## Selected projects
 
-Currently, I am studying **enantioselectivity in nickel-catalyzed asymmetric coupling** and contributing to tools for automated chemistry. I previously conducted undergraduate research in the **Toste group at UC Berkeley**, working on photochemical [2+2] cycloadditions and asymmetric sulfur(IV) oxidation.
+### [NiAsymCoupling](https://github.com/EthanTang2005/NiAsymCoupling)
 
-### Featured project
+I curated **7,935 result rows** from the literature, linking molecular structures and reaction conditions to reported selectivity and source references. The main scope covers **4,596 rows** for nickel-catalyzed C(sp²)–C(sp³) bond formation. A single experiment can appear in multiple rows, and one row can summarize several experiments.
 
-#### [NiAsymCoupling](https://github.com/EthanTang2005/NiAsymCoupling)
+[SQLite and CSV · v2.0.0](https://github.com/EthanTang2005/NiAsymCoupling/releases/tag/v2.0.0) · [Run a Python query](https://github.com/EthanTang2005/NiAsymCoupling/blob/v2.0.0/examples/query.py) · [View ligand L21 in 2D and 3D](https://ethantang2005.github.io/#ligand)
 
-A curated collection of literature-derived nickel asymmetric coupling results, linking molecular structures, reaction conditions, and selectivity to their sources.
+### [TLC Pool](https://github.com/EthanTang2005/TLC_POOL)
 
-- **7,935 source-result rows**, including **4,596 main-scope rows** for nickel-reported C(sp²)–C(sp³) bond formation.
-- SQLite and CSV data with source locators, explicit missing values, and quality flags.
-- Query examples, validation scripts, and documentation for reproducible use.
+I built a planner for manual silica columns. Enter the R<sub>f</sub> values of a target and a nearby impurity from a scouting TLC plate. The planner estimates elution windows, suggests fraction volumes and flags tubes to check by TLC before pooling.
 
-These counts describe source-result rows, not independent experiments. See the repository for scope, data access, licensing, and known limitations.
+[Try the planner](https://tlc-pool-lab.yctang2005558082.chatgpt.site/) · [Inspect the benchmark](https://github.com/EthanTang2005/TLC_POOL#public-data-benchmark)
 
-### Research in progress
+## Research
 
-**Learning selectivity from limited reaction data**  
-Comparing molecular descriptors, fingerprints, and pretrained 3D representations for nickel-catalyzed asymmetric coupling, with attention to ligand-grouped evaluation and generalization across literature sources.
+- I compare **molecular representations** by testing how well models predict enantiomeric excess for ligands held out of training.
+- For **Opto-CLAW**, I prepare 3D molecular conformers and match paper titles and abstracts to their DOIs.
+- In the **Toste group at UC Berkeley**, I worked on photochemical [2+2] cycloadditions and asymmetric sulfur(IV) oxidation.
 
-**Chemical inputs and literature data for OptoClaw**  
-My contributions focus on generating initial 3D molecular conformers and building a paper title/abstract database, including DOI reconciliation and provenance tracking.
-
-**Connecting computation with experiment**  
-Developing nickel-complex construction and structural-screening workflows alongside my background in synthesis and reaction analysis.
-
-### Tools I work with
-
-| Area | Tools & methods |
-| :--- | :--- |
-| Programming & data | Python, SQL / SQLite, pandas, NumPy, Git, Bash |
-| Machine learning | PyTorch, scikit-learn, PyTorch Geometric |
-| Molecular modeling | RDKit, GFN2-xTB, CREST, Gaussian |
-| Experimental chemistry | Organic synthesis, NMR, HPLC, UV–Vis |
-
-### Let's connect
-
-I'm happy to exchange ideas about **chemical machine learning, reaction databases, and self-driving laboratories**.
-
-[yctang2005@gmail.com](mailto:yctang2005@gmail.com)
+I work with Python, SQLite, RDKit, scikit-learn and PyTorch. I’m always happy to talk about reaction data and lab automation.
