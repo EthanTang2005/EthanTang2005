@@ -23,7 +23,13 @@ I’m a chemistry undergraduate in the **Cuiying Honors Program at Lanzhou Unive
 
 [Try the L21 mirror test](https://ethantang2005.github.io/#ligand) · [Reproduce it in RDKit](https://github.com/EthanTang2005/EthanTang2005.github.io/tree/main/examples)
 
-## Open projects
+## Selected projects
+
+### [KINETIQ LAB](https://ethantang2005.github.io/#tennis)
+
+I built a tennis video analysis tool that runs in the browser. It uses MediaPipe to break down a swing, tracks the ball across frames and lets players mark contacts and bounces for a narrated replay. Videos stay on the player’s device.
+
+[Explore a forehand down the line and the crosscourt reply](https://ethantang2005.github.io/#rally)
 
 ### [NiAsymCoupling](https://github.com/EthanTang2005/NiAsymCoupling)
 
